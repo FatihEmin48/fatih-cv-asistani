@@ -4,7 +4,7 @@ env.allowLocalModels = false;
 
 const CATEGORY_KEYWORDS = {
   "İletişim": ["iletişim", "telefon", "e-posta", "eposta", "email", "mail", "linkedin", "github", "ulaş", "scholar", "medium"],
-  "Eğitim": ["eğitim", "okul", "üniversite", "lisans", "yüksek lisans", "mezun", "formasyon", "okuyor", "okudu"],
+  "Eğitim": ["eğitim", "okul", "üniversite", "lisans", "yüksek lisans", "doktora", "mezun", "formasyon", "okuyor", "okudu"],
   "Teknik Yetenekler": ["beceri", "yetenek", "teknoloji", "araç", "programlama dil", "hangi dil", "kullandığı dil", "hakim"],
   "Mesleki Deneyim": ["deneyim", "iş yeri", "şirket", "firma", "kariyer", "staj", "işe girdi"],
   "Projeler": ["proje", "geliştirdiği proje", "hangi projelerde"],
@@ -132,7 +132,7 @@ async function answer(question) {
   }));
   scored.sort((a, b) => b.score - a.score);
 
-  const top = scored.slice(0, Math.min(scored.length, 4));
+  const top = scored.slice(0, Math.min(scored.length, 5));
 
   const groups = new Map();
   for (const s of top) {

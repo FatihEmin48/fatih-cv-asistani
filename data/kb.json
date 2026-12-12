@@ -7,7 +7,17 @@
   {
     "id": "hakkimda",
     "category": "Hakkımda",
-    "text": "Fatih Emin Karahan, Bursa Uludağ Üniversitesi'nde Bilgisayar Mühendisliği yüksek lisans öğrencisidir. Yapay zeka alanında, özellikle görüntü işleme, doğal dil işleme ve üretken yapay zeka konularında projeler geliştirmektedir. Akıllı tarım teknolojileri, medikal görüntü analizi ve veri işleme süreçleri üzerine yenilikçi projeler geliştirmiştir."
+    "text": "Fatih Emin Karahan, Bursa Uludağ Üniversitesi'nde Bilgisayar Mühendisliği doktora öğrencisidir. Yapay zeka alanında, özellikle görüntü işleme, doğal dil işleme ve üretken yapay zeka konularında projeler geliştirmektedir. Akıllı tarım teknolojileri, medikal görüntü analizi ve veri işleme süreçleri üzerine yenilikçi projeler geliştirmiştir."
+  },
+  {
+    "id": "egitim-doktora",
+    "category": "Eğitim",
+    "text": "Bursa Uludağ Üniversitesi - Bilgisayar Mühendisliği Doktora, 2026-Devam ediyor. Danışman: Doç. Dr. Gıyasettin Özcan."
+  },
+  {
+    "id": "egitim-akademi",
+    "category": "Eğitim",
+    "text": "Millî Eğitim Akademisi - Öğretmenlik Mesleğine Hazırlık Eğitimi, 2026-Devam ediyor. Alan: Bilişim Teknolojileri."
   },
   {
     "id": "egitim-yuksek-lisans",
@@ -97,6 +107,6 @@
   {
     "id": "referans",
     "category": "Referans",
-    "text": "Referans: Doç. Dr. Gıyasettin Özcan, Yüksek Lisans Danışmanı, Bursa Uludağ Üniversitesi. E-posta: gozcan@uludag.edu.tr. Telefon: +90 (224) 294 2792."
+    "text": "Referans: Doç. Dr. Gıyasettin Özcan, Yüksek Lisans ve Doktora Danışmanı, Bursa Uludağ Üniversitesi. E-posta: gozcan@uludag.edu.tr. Telefon: +90 (224) 294 2792."
   }
 ]

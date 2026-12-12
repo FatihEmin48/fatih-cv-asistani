@@ -3,7 +3,7 @@ import { pipeline, cos_sim, env } from "https://cdn.jsdelivr.net/npm/@xenova/tra
 env.allowLocalModels = false;
 
 const CATEGORY_KEYWORDS = {
-  "İletişim": ["iletişim", "telefon", "e-posta", "eposta", "email", "mail", "linkedin", "github", "ulaş", "scholar", "medium"],
+  "İletişim": ["iletişim", "telefon", "e-posta", "eposta", "email", "mail", "linkedin", "github", "ulaş", "scholar", "orcid", "orcıd", "medium"],
   "Eğitim": ["eğitim", "okul", "üniversite", "lisans", "yüksek lisans", "doktora", "mezun", "formasyon", "okuyor", "okudu"],
   "Teknik Yetenekler": ["beceri", "yetenek", "teknoloji", "araç", "programlama dil", "hangi dil", "kullandığı dil", "hakim"],
   "Mesleki Deneyim": ["deneyim", "iş yeri", "şirket", "firma", "kariyer", "staj", "işe girdi"],
@@ -35,7 +35,7 @@ function setStatus(msg) {
 }
 
 const LINK_PATTERN =
-  /(https?:\/\/[^\s)]+|(?:www\.)?(?:linkedin\.com|github\.com|scholar\.google\.com|medium\.com|doi\.org)\/[^\s)]+|[\w.+-]+@[\w-]+\.[\w.-]+|\+\d[\d\s]{8,}\d)/g;
+  /(https?:\/\/[^\s)]+|(?:www\.)?(?:linkedin\.com|github\.com|scholar\.google\.com|medium\.com|orcid\.org|doi\.org)\/[^\s)]+|[\w.+-]+@[\w-]+\.[\w.-]+|\+\d[\d\s]{8,}\d)/g;
 
 function renderMessageContent(el, text) {
   el.textContent = "";
@@ -55,7 +55,7 @@ function renderMessageContent(el, text) {
     a.rel = "noopener";
     if (/^https?:\/\//.test(trimmed)) {
       a.href = trimmed;
-    } else if (/^(www\.)?(linkedin\.com|github\.com|scholar\.google\.com|medium\.com|doi\.org)\//.test(trimmed)) {
+    } else if (/^(www\.)?(linkedin\.com|github\.com|scholar\.google\.com|medium\.com|orcid\.org|doi\.org)\//.test(trimmed)) {
       a.href = `https://${trimmed}`;
     } else if (/^[\w.+-]+@[\w-]+\.[\w.-]+$/.test(trimmed)) {
       a.href = `mailto:${trimmed}`;
